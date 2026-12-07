@@ -90,7 +90,7 @@ For a general self-directed introduction to Overlayer, you should:
 See also: More things to note or try. ↓
 
 ## More things to note or try
-- The 'plots/' folder contains sample plots.
+- The 'plots/' folder contains sample plots (note: some of the sample plots changed after the video was recorded; I fixed a bug)
 - The 'data/' folder contains sample datasets.
 - Overlayer provides a list of .csv files available to load. Note test.txt is not included in the list.
 - test_blank.csv contains only column headers and is ready to add data.
